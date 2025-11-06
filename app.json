@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Vision GO",
+    "slug": "vision-go",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.visiongo.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs camera access to detect objects and provide navigation assistance for visually impaired users.",
+        "NSMicrophoneUsageDescription": "This app needs microphone access for voice commands.",
+        "NSSpeechRecognitionUsageDescription": "This app uses speech recognition for voice commands to help visually impaired users navigate."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      },
+      "package": "com.visiongo",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Vision GO to access your camera to detect objects and obstacles for safe navigation."
+        }
+      ]
+    ]
+  }
+}

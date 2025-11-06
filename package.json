@@ -1,0 +1,49 @@
+{
+  "name": "vision-go",
+  "version": "1.0.0",
+  "description": "AI-powered blind navigation assistance app with TensorFlow Lite object detection",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "prebuild": "expo prebuild",
+    "clean": "expo prebuild --clean",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "~1.23.1",
+    "@react-native-voice/voice": "^3.2.4",
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/stack": "^6.3.20",
+    "buffer": "^6.0.3",
+    "expo": "~50.0.14",
+    "expo-asset": "~9.0.2",
+    "expo-av": "~13.10.4",
+    "expo-camera": "~14.1.0",
+    "expo-file-system": "~16.0.7",
+    "expo-haptics": "~12.8.1",
+    "expo-image-manipulator": "~11.8.0",
+    "expo-media-library": "~15.9.1",
+    "expo-modules-core": "~1.11.0",
+    "expo-speech": "~11.7.0",
+    "jpeg-js": "^0.4.4",
+    "onnxruntime-react-native": "^1.23.2",
+    "react": "18.2.0",
+    "react-native": "0.73.6",
+    "react-native-fast-tflite": "^1.6.1",
+    "react-native-fs": "^2.20.0",
+    "react-native-gesture-handler": "~2.14.0",
+    "react-native-reanimated": "~3.6.2",
+    "react-native-safe-area-context": "4.8.2",
+    "react-native-screens": "~3.29.0",
+    "react-native-svg": "14.1.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@types/react": "~18.2.45",
+    "@types/react-native": "~0.73.0",
+    "typescript": "^5.3.3"
+  },
+  "private": true
+}
